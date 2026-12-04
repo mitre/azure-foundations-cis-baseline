@@ -4,7 +4,7 @@ maintainer: MITRE SAF Team
 copyright: The MITRE Corporation
 copyright_email: saf@groups.mitre.org
 license: Apache-2.0
-summary: An InSpec Compliance Profile
+summary: "InSpec profile with tests mapped to the CIS Microsoft Azure Foundations Benchmark v3.0.0 - 2024-09-05"
 version: 3.0.0
 supports:
   platform: os
